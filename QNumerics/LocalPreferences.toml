@@ -1,0 +1,7 @@
+[QuizStudent]
+server_url = "wss://quiz.rayegun.com"
+
+    [QuizStudent.resume_tokens]
+    "wss://quiz.rayegun.com|AMK9KK" = "fff8c92f747565f3c294ffe2e894ae98"
+    "wss://quiz.rayegun.com|M665NX" = "cc14ae9ec0100fe25e7c90d0da253f6d"
+    "wss://quiz.rayegun.com|U2X2UQ" = "ff85c2d6876e7faefac78f1a3f0c331c"
